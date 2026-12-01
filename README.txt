@@ -1,0 +1,4 @@
+Score Tracker Android 1.4 - source project, not an APK.
+Upload all files (including hidden .github/workflows/android.yml) to a NEW GitHub repository. Actions > Build Android APK > Run workflow. After success, download Score-Tracker-APK artifact, unzip and install app-debug.apk on Android. Allow installation from the file manager if prompted.
+Local build: install Node 22, JDK 21, Android Studio SDK 35; npm install; npx cap add android; npx cap sync android; python prepare_android.py; cd android; gradlew assembleDebug (Windows) or ./gradlew assembleDebug (Linux).
+Debug signing is for testing. For durable updates use a stable release signing key. Data remains in IndexedDB inside the app; import JSON from previous PWA. No hosting required after installation. Native sharing/export and keyboard behavior require device testing.
